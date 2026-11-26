@@ -1,0 +1,2 @@
+-keepattributes *Annotation*
+-keep class ua.kpi.geothermal.pz27.** { *; }
